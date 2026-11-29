@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#100f24" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700&family=Poppins:wght@500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <meta name="description" content="CHEMVERSE: an educational 3D chemistry app for learning molecules, orbitals, crystals and the periodic table." />
+    <title>CHEMVERSE</title>
+  </head>
+  <body>
+    <div id="root"><p id="boot" style="font:15px system-ui,sans-serif;color:#9fb3c8;text-align:center;padding:40px 16px">Loading CHEMVERSE…</p></div>
+    <noscript><p style="font:15px system-ui,sans-serif;color:#9fb3c8;text-align:center;padding:40px 16px">Please turn on JavaScript to use CHEMVERSE.</p></noscript>
+    <script>
+      setTimeout(function () {
+        var b = document.getElementById('boot');
+        if (b) b.textContent = 'CHEMVERSE could not start. Please refresh the page. If this keeps happening, the site was published without being built (publish the "dist" build, not the source files).';
+      }, 6000);
+    </script>
+    <link rel="stylesheet" href="./assets/app.css" />
+    <script type="module" src="./assets/app.js"></script>
+  </body>
+</html>
